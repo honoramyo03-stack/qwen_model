@@ -1,0 +1,32 @@
+```
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Python related (if any Python files exist in the project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Build outputs
+dist/
+build/
+target/
+```
